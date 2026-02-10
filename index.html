@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birthday Letter for Adesuwa</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAA=="
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <header class="header">
+        <h1 class="title">Write a Birthday Letter for Adesuwa 💙</h1>
+        <p class="subtitle">
+          Share your heartfelt birthday message for Adesuwa. Your letter will be
+          part of a special surprise on her birthday!
+        </p>
+      </header>
+
+      <!-- Main Content -->
+      <div class="form-container">
+        <!-- Form -->
+        <form id="letterForm" class="letter-form">
+          <div class="form-group">
+            <label for="name" class="form-label">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="form-input"
+              placeholder="Enter your name"
+              required
+            />
+            <span class="error-message" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="letter" class="form-label">Your Letter</label>
+            <textarea
+              id="letter"
+              name="letter"
+              class="form-textarea"
+              placeholder="Write your heartfelt message here..."
+              rows="8"
+              required
+            ></textarea>
+            <span class="error-message" id="letterError"></span>
+          </div>
+
+          <button type="submit" class="submit-btn" id="submitBtn">
+            <span class="btn-text">Submit Letter</span>
+            <span class="btn-loader" style="display: none">
+              <span class="loader"></span>
+            </span>
+          </button>
+        </form>
+
+        <!-- Success Message (shown after animation) -->
+        <div class="success-message" id="successMessage" style="display: none">
+          <div class="success-icon">🎉</div>
+          <h2>Thank you!</h2>
+          <p>
+            Your letter has been submitted successfully. Adesuwa is going to
+            love this! 🎉
+          </p>
+          <button class="new-letter-btn" id="newLetterBtn">
+            Write Another Letter
+          </button>
+        </div>
+
+        <!-- Letter Envelope Animation Container -->
+        <div class="envelope-container" id="envelopeContainer"></div>
+      </div>
+
+      <!-- Decorative Elements -->
+      <div class="decorative-dots top-left"></div>
+      <div class="decorative-dots bottom-right"></div>
+    </div>
+
+    <!-- App Scripts -->
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
